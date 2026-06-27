@@ -1,0 +1,1 @@
+function showMassage() { alert( 'hellow everyone' ); }

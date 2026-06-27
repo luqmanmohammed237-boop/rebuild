@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(30, 155, 155);
+    margin: auto;
+}
+h1 { border-style:solid ;
+color: aliceblue; 
+text-align: center;
+text-decoration-line: underline;
+direction: rtl;
+text-transform: capitalize;
+text-shadow: 50px 24px 23px black;
+font-variant: small-caps;
+
+}
+#solid { border-style: solid;
+}
+#dotted { border-style: dotted; 
+}
+#double { border-style: double; border-color: brown;
+    border-width: 5px; border-radius: 50px;
+}
+#dashed { border: 4px dashed white;
+    padding: 10px ; margin : auto;
+
+    border-radius: 10px;
+}
+p {
+    color: white;
+    font-size: 15px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 5px black;
+    direction: rtl;
+text-transform: capitalize;
+}
+a {
+    color: brown;
+    text-align: center;
+    background-color: black;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: 'Courier New', Courier, monospace;
+    text-shadow: 10px 5px 6px blue;
+}
+a:link {
+    color: azure;
+}
